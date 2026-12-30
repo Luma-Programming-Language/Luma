@@ -168,4 +168,4 @@ Delete the install directory (`C:\Program Files\luma` or `%USERPROFILE%\.luma`) 
 
 ---
 
-Luma is licensed under the MIT License.
+Luma is licensed under the Apache 2.0 License.
